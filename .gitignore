@@ -1,0 +1,26 @@
+# Dependencies & Build Outputs
+node_modules
+dist
+tsconfig.tsbuildinfo
+*.log
+
+# Environment Variables (Secrets)
+.env
+.env.local
+.env.*.local
+
+# Android Build & Signing Secrets
+android/local.properties
+android/app/build
+android/.gradle
+*.keystore
+*.jks
+keystore.properties
+google-services.json
+
+# Local AI / Editor Metadata
+.agent/
+.gemini/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,33 @@
+appId: com.motogauge.app
+name: MotoGauge 02 - Fuel Quick Odometer (2x4 Grid) & No GPS Button
+---
+- launchApp
+- tapOn:
+    id: "nav-fuel"
+
+# Scroll Fuel entry form into the middle of viewport (clear of fixed bottom nav & AdMob banner)
+- scrollUntilVisible:
+    element:
+      id: "fuel-vol"
+    direction: DOWN
+    centerElement: true
+
+# Verify all 8 quick odometer buttons (+100..+1 / -100..-1)
+- assertVisible: "+100"
+- assertVisible: "+50"
+- assertVisible: "+10"
+- assertVisible: "+1"
+- assertVisible: "-100"
+- assertVisible: "-50"
+- assertVisible: "-10"
+- assertVisible: "-1"
+
+# Verify GPS button is completely removed (Play Data Safety compliance)
+- assertNotVisible:
+    id: "fuel-gps-btn"
+
+# Tap +100 then -100 to verify symmetrical quick stepper responsiveness
+- tapOn: "+100"
+- tapOn: "-100"
+- assertVisible:
+    id: "fuel-odo"

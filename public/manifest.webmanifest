@@ -1,0 +1,17 @@
+{
+  "name": "MotoGauge",
+  "short_name": "MotoGauge",
+  "description": "Offline Motorcycle & Car Maintenance D-Day and Fuel Economy Tracker",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0E14",
+  "theme_color": "#0B0E14",
+  "icons": [
+    {
+      "src": "/assets/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

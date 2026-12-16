@@ -1,0 +1,35 @@
+appId: com.motogauge.app
+name: MotoGauge 03 - i18n (ko/ja/en) Switch & Android 11+ JSON Backup Share Sheet
+---
+- launchApp
+- tapOn:
+    id: "nav-settings"
+
+# Switch across Japanese -> English -> Korean
+- tapOn:
+    id: "lang-btn-ja"
+- assertVisible: "言語設定"
+
+- tapOn:
+    id: "lang-btn-en"
+- assertVisible: "Language"
+
+- tapOn:
+    id: "lang-btn-ko"
+- assertVisible: "언어 설정"
+
+# Scroll JSON Backup export button into vertical center (clear of bottom nav & AdMob banner)
+- scrollUntilVisible:
+    element:
+      id: "export-backup-btn"
+    direction: DOWN
+    centerElement: true
+- tapOn:
+    id: "export-backup-btn"
+
+# Dismiss Android Share sheet with native Back button -> app stays alive cleanly
+- waitForAnimationToEnd
+- back
+- waitForAnimationToEnd
+- assertVisible:
+    id: "nav-settings"

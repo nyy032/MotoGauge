@@ -1,0 +1,163 @@
+{
+  "version": 3,
+  "disclaimer": {
+    "ko": "모든 소모품 교체 주기는 일반 권장 참고값이며, 제조사 매뉴얼 및 주행 환경이 우선합니다.",
+    "ja": "すべての消耗品交換周期は一般的な推奨目安であり、メーカーのマニュアルおよび走行環境が優先されます。",
+    "en": "All maintenance intervals are general recommended references only; your manufacturer's manual takes precedence."
+  },
+  "bike": [
+    {
+      "id": "bike_engine_oil",
+      "icon": "droplet",
+      "name": {
+        "ko": "엔진오일",
+        "ja": "エンジンオイル",
+        "en": "Engine Oil"
+      },
+      "intervalKm": 3000,
+      "intervalMonths": 6
+    },
+    {
+      "id": "bike_chain_lube",
+      "icon": "link",
+      "name": {
+        "ko": "체인 청소·급유",
+        "ja": "チェーン清掃・注油",
+        "en": "Chain Clean & Lube"
+      },
+      "intervalKm": 500,
+      "intervalMonths": null
+    },
+    {
+      "id": "bike_chain_replace",
+      "icon": "cog",
+      "name": {
+        "ko": "체인 교체",
+        "ja": "チェーン交換",
+        "en": "Chain Replacement"
+      },
+      "intervalKm": 20000,
+      "intervalMonths": null
+    },
+    {
+      "id": "bike_tires",
+      "icon": "circle-dot",
+      "name": {
+        "ko": "타이어",
+        "ja": "タイヤ",
+        "en": "Tires"
+      },
+      "intervalKm": 15000,
+      "intervalMonths": null
+    },
+    {
+      "id": "bike_brake_pads",
+      "icon": "disc",
+      "name": {
+        "ko": "브레이크패드",
+        "ja": "ブレーキパッド",
+        "en": "Brake Pads"
+      },
+      "intervalKm": 20000,
+      "intervalMonths": null
+    },
+    {
+      "id": "bike_inspection",
+      "icon": "shield-check",
+      "name": {
+        "ko": "이륜차 정기검사",
+        "ja": "二輪車検",
+        "en": "Bike Inspection"
+      },
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "isInspection": true,
+      "deadlineKind": "inspection"
+    },
+    {
+      "id": "bike_insurance",
+      "icon": "shield-check",
+      "name": {
+        "ko": "이륜차 보험",
+        "ja": "バイク保険",
+        "en": "Bike Insurance"
+      },
+      "intervalKm": null,
+      "intervalMonths": 12,
+      "isInspection": true,
+      "deadlineKind": "insurance"
+    }
+  ],
+  "car": [
+    {
+      "id": "car_engine_oil",
+      "icon": "droplet",
+      "name": {
+        "ko": "엔진오일",
+        "ja": "エンジンオイル",
+        "en": "Engine Oil"
+      },
+      "intervalKm": 5000,
+      "intervalMonths": 6
+    },
+    {
+      "id": "car_cabin_filter",
+      "icon": "wind",
+      "name": {
+        "ko": "에어컨필터",
+        "ja": "エアコンフィルター",
+        "en": "Cabin Air Filter"
+      },
+      "intervalKm": 12000,
+      "intervalMonths": 12
+    },
+    {
+      "id": "car_tires",
+      "icon": "circle-dot",
+      "name": {
+        "ko": "타이어",
+        "ja": "タイヤ",
+        "en": "Tires"
+      },
+      "intervalKm": 40000,
+      "intervalMonths": null
+    },
+    {
+      "id": "car_battery",
+      "icon": "battery-charging",
+      "name": {
+        "ko": "배터리",
+        "ja": "バッテリー",
+        "en": "Battery"
+      },
+      "intervalKm": null,
+      "intervalMonths": 36
+    },
+    {
+      "id": "car_inspection",
+      "icon": "shield-check",
+      "name": {
+        "ko": "자동차 정기검사",
+        "ja": "車検（定期検査）",
+        "en": "Vehicle Inspection"
+      },
+      "intervalKm": null,
+      "intervalMonths": 24,
+      "isInspection": true,
+      "deadlineKind": "inspection"
+    },
+    {
+      "id": "car_insurance",
+      "icon": "shield-check",
+      "name": {
+        "ko": "자동차 보험",
+        "ja": "自動車保険",
+        "en": "Auto Insurance"
+      },
+      "intervalKm": null,
+      "intervalMonths": 12,
+      "isInspection": true,
+      "deadlineKind": "insurance"
+    }
+  ]
+}

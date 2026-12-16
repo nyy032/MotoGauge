@@ -1,0 +1,33 @@
+appId: com.motogauge.app
+name: MotoGauge 01 - 5-Tab Navigation & Android Native Back Button
+---
+- launchApp
+- assertVisible:
+    id: "nav-dashboard"
+- assertVisible:
+    id: "nav-garage"
+- assertVisible:
+    id: "nav-fuel"
+- assertVisible:
+    id: "nav-tour"
+- assertVisible:
+    id: "nav-settings"
+
+# Navigate across tabs
+- tapOn:
+    id: "nav-garage"
+- tapOn:
+    id: "nav-tour"
+- tapOn:
+    id: "nav-settings"
+
+# Verify Settings loads (no interstitial ad blocks navigation)
+- assertVisible:
+    id: "lang-btn-ko"
+
+# Press native Android back button -> must return to Cockpit without exiting app
+- back
+- assertVisible:
+    id: "nav-dashboard"
+- assertNotVisible:
+    id: "lang-btn-ko"

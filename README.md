@@ -36,6 +36,17 @@
 
 ---
 
+## 実機スクリーンショット（Galaxy Z Fold 5）
+
+実機（Samsung Galaxy Z Fold 5）の折りたたみカバー画面・展開画面の両方で検証した画面例です。  
+実機検証で検出した改善課題は [Milestone: v1.1 - Galaxy Z Fold 5 実機QA改善](https://github.com/nyy032/MotoGauge/milestone/1)（Issues `#1`〜`#11`）でトラッキングしています。
+
+| 折りたたみ・メーター | 折りたたみ・ツアー | カスタム多言語カレンダー | 展開・ガレージ |
+| :---: | :---: | :---: | :---: |
+| <img src="./docs/screenshots/fold5/0001.jpg" width="160" alt="Folded Cockpit" /> | <img src="./docs/screenshots/fold5/0018.jpg" width="160" alt="Folded Tours" /> | <img src="./docs/screenshots/fold5/0022.jpg" width="160" alt="Custom Localized Calendar" /> | <img src="./docs/screenshots/fold5/0010.jpg" width="220" alt="Unfolded Garage" /> |
+
+---
+
 ## 主な機能
 
 1. **ガレージ管理 ＆ 消耗品プリセットエンジン (`presets.json`)**
